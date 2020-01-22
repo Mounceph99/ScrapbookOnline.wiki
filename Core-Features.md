@@ -2,7 +2,7 @@
 
 
 ***
-## #2 Follow Users
+### #2 Follow Users
 
 
 ***
