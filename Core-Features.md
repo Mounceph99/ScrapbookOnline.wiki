@@ -1,9 +1,9 @@
 ### #1 Upload Pictures
-
+_Insert Text Here_
 
 ***
 ### #2 Follow Users
-
+_Insert Text Here_
 
 ***
 ### #3 Leave a Comment
