@@ -3,7 +3,7 @@ _Insert Text Here_
 
 ***
 ### #2 Follow Users
-_Insert Text Here_
+In the purpose of enhance the binding between every user in social media, to Follow other users is a necessary feature. User can neither Follow other users in the main feed, or in the user page. In the main feed, for every post, it is displayed the creator of this post, the content of this post, etc. Beside the creator (or owner) of this post, the user can choose to follow the owner of the post by clicked a small Follow bottom beside his/her profile picture. Another method to follow an user is through Follow bottom of the profile page of the user. Since user can choose to follow someone, the user can also choose to un-follow someone they followed by the two methods above.
 
 ***
 ### #3 Leave a Comment
