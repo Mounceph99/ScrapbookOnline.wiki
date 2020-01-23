@@ -14,4 +14,22 @@ Jeffrey Wilgus
 
 This being our first meeting, we simply discussed, informally, our high-level ideas for the project. Topics included (1) possible languages and frameworks to use including: React, Node.js, and Material UI; the question of database was raised but tabled for a later date, (2) possible layouts for the front page of our web page, and (3) possible addition features to implement including: a chat facility, a favorites/liked posts screen, and separate photo feeds for general photos and photos from posters that users have specifically followed.
 
-We adjourned without setting another meeting date.
+We adjourned without setting another meeting date.  
+
+## January 21, 2020 Meeting 2
+
+**Time**: 5:30-6:30 PM
+
+**Present**
+
+TianMing Chen  
+David Lang  
+Joseph Loiselle  
+Mounceph Morssaoui  
+Jeffrey Wilgus  
+
+**Summary**
+
+We analyzed the evaluation scheme for sprint one, identifying the tasks that needed to be completed including: (1) update the README of this repo to reflect our group information, and the basic information for our project, (2) creating and updating this wiki page, and (3) creating individual user stories for the three core features of our project. We assigned one of these tasks to each member of our group, and opened corresponding issues in this repo. We agreed to have our respective tasks ready by the coming Friday when we also agreed to meet again.
+
+Additional activities included selecting our presentation slot for this sprint, setting up a peer review policy for code pushes.
