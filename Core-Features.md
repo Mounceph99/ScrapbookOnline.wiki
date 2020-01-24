@@ -1,5 +1,10 @@
 ### #1 Upload Pictures
-_Insert Text Here_
+On the left side of the page there is a button named 'Photo'. When you click on it, a modal
+will appear containing a button called 'Gallery' at the center of the screen, a 'X' icon to 
+close the modal. When you click on 'Gallery', the file explorer window will open where you can 
+select a picture to post from your directory. After the user has selected his picture, 
+if the user click on the button 'Share', the picture will be posted on the main page. At any 
+time the user can click the 'X' icon to cancel the posting process.
 
 ***
 ### #2 Follow Users
