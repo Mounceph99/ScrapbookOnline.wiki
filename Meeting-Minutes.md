@@ -33,3 +33,21 @@ Jeffrey Wilgus
 We analyzed the evaluation scheme for sprint one, identifying the tasks that needed to be completed including: (1) update the README of this repo to reflect our group information, and the basic information for our project, (2) creating and updating this wiki page, and (3) creating individual user stories for the three core features of our project. We assigned one of these tasks to each member of our group, and opened corresponding issues in this repo. We agreed to have our respective tasks ready by the coming Friday when we also agreed to meet again.
 
 Additional activities included selecting our presentation slot for this sprint, setting up a peer review policy for code pushes.
+
+## January 24, 2020 Meeting 3
+
+**Time**: 1:21-2:09 PM
+
+**Present**
+
+TianMing Chen  
+David Lang  
+Joseph Loiselle  
+Mounceph Morssaoui  
+Jeffrey Wilgus  
+
+**Summary**
+
+Our activities during this meeting revolved primarily on discussing the layout of various screens for our app and drawing wire frames for them. In addition, we began discussing implementation details such as how to represent users and ancillary features such as logging in and receiving notifications. We determined the need to revise our user stores so that they capture high-level user needs, which can then be broken down into individual tasks.
+
+Our next meeting was set for Tuesday, January 28.
