@@ -51,3 +51,21 @@ Jeffrey Wilgus
 Our activities during this meeting revolved primarily on discussing the layout of various screens for our app and drawing wire frames for them. In addition, we began discussing implementation details such as how to represent users and ancillary features such as logging in and receiving notifications. We determined the need to revise our user stores so that they capture high-level user needs, which can then be broken down into individual tasks.
 
 Our next meeting was set for Tuesday, January 28.
+
+## January 28, 2020 Meeting 4
+
+**Time**: 5:30-7:30 PM
+
+**Present**
+
+TianMing Chen  
+David Lang  
+Joseph Loiselle  
+Mounceph Morssaoui  
+Jeffrey Wilgus  
+
+**Summary**
+
+This was our final (scheduled) meeting before the release date of sprint one. During this meeting, we refined our user stories; broke them down into achievable tasks; and assigned story points, priorities, and responsible parties to those tasks. We continued our abstract discussions of database technology, and explored the idea of finding a cloud solution for which student pricing options exist.
+
+We did not set another meeting date.
