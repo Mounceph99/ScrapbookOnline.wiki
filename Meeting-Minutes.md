@@ -69,3 +69,21 @@ Jeffrey Wilgus
 This was our final (scheduled) meeting before the release date of sprint one. During this meeting, we refined our user stories; broke them down into achievable tasks; and assigned story points, priorities, and responsible parties to those tasks. We continued our abstract discussions of database technology, and explored the idea of finding a cloud solution for which student pricing options exist.
 
 We did not set another meeting date.
+
+## February 11, 2020 Meeting 5
+
+**Time**: 4:30-6:00 PM
+
+**Present**
+
+TianMing Chen  
+David Lang  
+Joseph Loiselle  
+Mounceph Morssaoui  
+Jeffrey Wilgus  
+
+**Summary**
+
+This being our first formal meeting in some time (scheduling conflicts prevented earlier meetings), we began by apprising each other of the status of our respective tasks. Despite progress being made on all fronts, there was still a considerable amount of work to be completed on all core features and basic functionality. The main issue discussed was the implementation of a database and interface between it and our UI. At a high level, our database is to consist of three tables: (1) user, (2) post, and (3) comment. Also discussed was our thoughts regarding additional features that we would like to begin implementing during the next sprint.
+
+We did not set another meeting date.
