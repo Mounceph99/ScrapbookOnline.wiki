@@ -87,3 +87,37 @@ Jeffrey Wilgus
 This being our first formal meeting in some time (scheduling conflicts prevented earlier meetings), we began by apprising each other of the status of our respective tasks. Despite progress being made on all fronts, there was still a considerable amount of work to be completed on all core features and basic functionality. The main issue discussed was the implementation of a database and interface between it and our UI. At a high level, our database is to consist of three tables: (1) user, (2) post, and (3) comment. Also discussed was our thoughts regarding additional features that we would like to begin implementing during the next sprint.
 
 We did not set another meeting date.
+
+## February 25, 2020 Meeting 6
+
+**Time**: 10:00-11:00 AM
+
+**Present**
+
+TianMing Chen  
+David Lang  
+Joseph Loiselle  
+Mounceph Morssaoui  
+Jeffrey Wilgus  
+Yan Kassab
+
+**Summary**
+
+Discussed on setting up the database and creating a second version of the application using pure HTML because some members are not familiar with current technologies. Discussed the current progress of each members and reassigned tasks to members to help the ones that are in difficulties. Talked about the next meeting.
+
+## February 11, 2020 Meeting 7
+
+**Time**: 4:30-6:00 PM
+
+**Present**
+
+TianMing Chen  
+David Lang  
+Joseph Loiselle  
+Mounceph Morssaoui  
+Jeffrey Wilgus  
+Yan Kassab
+
+**Summary**
+
+Discussed that we are using pure html instead of react because some members don't know how to build UI using Material UI. We did a demo of the two versions of application that we currently have and we will be focusing with the one that Yan started. 
