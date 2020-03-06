@@ -105,7 +105,7 @@ Yan Kassab
 
 Discussed on setting up the database and creating a second version of the application using pure HTML because some members are not familiar with current technologies. Discussed the current progress of each members and reassigned tasks to members to help the ones that are in difficulties. Talked about the next meeting.
 
-## March 5, 2020 Meeting 7
+## March 2, 2020 Meeting 7
 
 **Time**: 4:30-6:00 PM
 
@@ -120,4 +120,21 @@ Yan Kassab
 
 **Summary**
 
-Discussed that we are using pure html instead of react because some members don't know how to build UI using Material UI. We did a demo of the two versions of application that we currently have and we will be focusing with the one that Yan started. 
+Discussed that we are using pure html instead of react because some members don't know how to build UI using Material UI. We did a demo of the two versions of application that we currently have and we will be focusing with the one that Yan started.
+
+## March 5, 2020 Meeting 7
+
+**Time**: 3:30-4:40 PM
+
+**Present**
+
+TianMing Chen  
+David Lang  
+Joseph Loiselle  
+Mounceph Morssaoui  
+Jeffrey Wilgus  
+Yan Kassab
+
+**Summary**
+
+This was our final meeting before sprint 3 is due. We focused entirely on putting final touches on our revamped product, and identifying and correcting (or assigning responsibility) for any remaining bugs. Tests were another major issue due to the fact that we needed to redesign them given our change in direction, and also consumed a major portion of our time.
