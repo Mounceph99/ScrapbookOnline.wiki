@@ -122,7 +122,7 @@ Yan Kassab
 
 Discussed that we are using pure html instead of react because some members don't know how to build UI using Material UI. We did a demo of the two versions of application that we currently have and we will be focusing with the one that Yan started.
 
-## March 5, 2020 Meeting 7
+## March 5, 2020 Meeting 8
 
 **Time**: 3:30-4:40 PM
 
