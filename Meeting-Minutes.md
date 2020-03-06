@@ -105,7 +105,7 @@ Yan Kassab
 
 Discussed on setting up the database and creating a second version of the application using pure HTML because some members are not familiar with current technologies. Discussed the current progress of each members and reassigned tasks to members to help the ones that are in difficulties. Talked about the next meeting.
 
-## February 11, 2020 Meeting 7
+## March 5, 2020 Meeting 7
 
 **Time**: 4:30-6:00 PM
 
