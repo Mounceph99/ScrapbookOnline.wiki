@@ -1,3 +1,3 @@
 Welcome to the soen341_project wiki!
 
-![](https://imgur.com/ZWIolOz)
+![](https://i.imgur.com/ZWIolOz.png)
