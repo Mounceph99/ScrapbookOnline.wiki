@@ -1,6 +1,6 @@
 At a minimum we agree to adhere to the following code formatting rules:
 
-1. Pascal case shall be used for classes and camel case used for all other objects.
+1. Camel case or snake case could be used for naming functions and variables.
 2. No line shall exceed 120 columns of characters.
 3. Whenever possible, a functional, lambda syntax should be preferred over blocks.
 4. Class, function, and statement blocks shall be opened on the same line as their declarations.
