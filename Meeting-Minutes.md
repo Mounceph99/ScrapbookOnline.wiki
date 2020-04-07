@@ -189,4 +189,4 @@ Jeffrey Wilgus
 
 **Summary**
 
-This meeting was to discuss what to finalize in our sprint and to necessary modifications such as readme and label issues. In addition, we went through the report and reviewed what we have so far. 
+This meeting was to discuss what to finalize in our sprint and the necessary modifications such as readme and label issues. In addition, we went through the report and reviewed what we have so far. 
