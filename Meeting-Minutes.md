@@ -138,3 +138,52 @@ Yan Kassab
 **Summary**
 
 This was our final meeting before sprint 3 is due. We focused entirely on putting final touches on our revamped product, and identifying and correcting (or assigning responsibility) for any remaining bugs. Tests were another major issue due to the fact that we needed to redesign them given our change in direction, and also consumed a major portion of our time.
+
+
+## March 27, 2020 Meeting 9
+
+**Time**: 1:00-2:00 PM
+
+**Present**
+TianMing Chen  
+David Lang  
+Joseph Loiselle  
+Mounceph Morssaoui  
+Jeffrey Wilgus 
+Yan Kassab
+ 
+**Summary**
+
+This meeting was to discuss about the presentation for our project and what are the issues left such as dark mode. We created additional issues for ESLINT and acceptance tests. 
+
+
+## April 2, 2020 Meeting 10
+
+**Time**: 4:00-5:00 PM
+
+**Present**
+TianMing Chen  
+David Lang  
+Joseph Loiselle  
+Mounceph Morssaoui  
+Jeffrey Wilgus 
+Yan Kassab
+ 
+**Summary**
+
+This meeting was to prepare and practice for the presentation of our project.
+
+## April 7, 2020 Meeting 11
+
+**Time**: 10:00-11:00 AM
+
+**Present**
+TianMing Chen  
+David Lang  
+Joseph Loiselle  
+Mounceph Morssaoui  
+Jeffrey Wilgus  
+
+**Summary**
+
+This meeting was to discuss what to finalize in our sprint and to necessary modifications such as readme and label issues. In addition, we went through the report and reviewed what we have so far. 
