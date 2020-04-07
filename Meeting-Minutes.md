@@ -145,6 +145,7 @@ This was our final meeting before sprint 3 is due. We focused entirely on puttin
 **Time**: 1:00-2:00 PM
 
 **Present**
+
 TianMing Chen  
 David Lang  
 Joseph Loiselle  
@@ -162,6 +163,7 @@ This meeting was to discuss about the presentation for our project and what are 
 **Time**: 4:00-5:00 PM
 
 **Present**
+
 TianMing Chen  
 David Lang  
 Joseph Loiselle  
@@ -178,6 +180,7 @@ This meeting was to prepare and practice for the presentation of our project.
 **Time**: 10:00-11:00 AM
 
 **Present**
+
 TianMing Chen  
 David Lang  
 Joseph Loiselle  
