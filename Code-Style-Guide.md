@@ -9,5 +9,7 @@ At a minimum we agree to adhere to the following code formatting rules:
 7. Logical units (classes, functions, statement blocks) should be short, and be concerned with changing one part of the system.
 8. Commenting out code is strongly discouraged. Instead code should either be immediately put where it belongs or deleted.
 9. Function and variable names should be meaningful (i.e. describe or relate to their purpose).
+10. Do not write dead code; Every function written must be used and every condition must be possible to execute.
+11. Indent code appropriately.
 
 This document should be updated at regular intervals as new considerations become apparent.
